@@ -1,0 +1,356 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    html, body{
+        height: 100%;
+        width: 100%;
+    }
+    #minicircle{
+        transition: transform 0.5s ease-out;
+        width: 10px;
+        height: 10px;
+        position: fixed;
+        z-index: 99999;
+        border-radius: 50%;
+        background-color: white;
+
+
+    }
+    .bounding{
+       width: fit-content;
+       overflow: hidden;
+      
+
+    }
+  
+    .bounding .boundingelem{
+        transform: translateY(100%);
+    }
+    #main{
+        height: 100%;
+        width: 100%;
+        background-color: black;
+    }
+
+    #hero{
+        color: white;
+        height: 100vh;
+        
+
+    }
+    #nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+
+    }
+    #nav a 
+    {
+        color : rgb(204, 59, 59);
+        text-decoration: none;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 20px;
+        padding: 10px;
+
+
+    }
+    h2{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 20px;
+        padding: 10px;
+    }
+    #heading{
+        margin-top: 90px;
+    }
+
+    #heading  h1 {
+        margin-left: 30px;
+        opacity: .8;
+        line-height: 1;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 8vw;
+        font-weight: 900;
+        
+    }
+    #heading #secondh1{
+    margin-left: 150px;
+
+
+   }
+   .blocktext{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    width:fit-content;
+    
+
+   }
+ .blocktext h5{
+    text-transform: uppercase;
+    text-align: right;
+ }
+ #chotiheading{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-top: 100px;
+    padding: 30px;
+
+    
+ }
+ #chotiheading h5{
+    text-transform: uppercase;
+    margin-top: .5vw;
+    font-size: 1.2vw;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: right;
+    
+ }
+ #herofooter{
+    padding: 0 2vw;
+    width: 100%;
+    position: absolute;
+    bottom: 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+ }
+ #herofooter a {
+    color :#fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 10px;
+    margin-left: 20px;
+
+
+ }
+ #herofooter #iconset{
+    display: flex;
+    gap:5px;
+
+
+ }
+ #herofooter .circle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #888;
+ }
+#second{
+    color: #fff;
+    padding-right: 2vw;
+    padding-top: 200px;
+   background-color: black;
+   width: 100%;
+   height: 100vh;
+   
+
+
+}
+.elem{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 3.5vw 3vw;
+    padding-right: 0;
+    border-top: 1px solid #888;
+
+}
+.elem h1{
+    text-transform: uppercase;
+    font-size: 7.6vw;
+    opacity: .7;
+
+}
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+
+.elem img{
+    opacity: 0;
+    height: 100%;
+    z-index: 999;
+    position: absolute;
+    pointer-events: none;
+
+}
+#about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 30px;
+    color: #fff;
+    padding: 8vw 5vw;
+    width: 100%;
+    background-color: black;
+
+
+
+}
+#textabout{
+   max-width: 600px;
+   width: 100%;
+    
+}
+#textabout h5{
+    text-transform: uppercase;
+    opacity: .6;
+    margin-bottom: 10px;
+}
+#textabout p{
+    line-height: 1.7;
+    margin-bottom: 30px;
+
+
+}
+#about img{
+    width: 100%;
+    max-width: 300px;
+}
+#textabout a{
+    padding: 12px 22px;
+    border: 1px solid #fff ;
+    border-radius: 100px;
+    color: #fff;
+    font-size: 12px;
+    text-decoration: none;
+
+
+}
+/* ---- Responsive Code ---- */
+@media (max-width: 768px){
+
+    #nav{
+        padding: 10px;
+    }
+
+    #nav a{
+        font-size: 16px;
+    }
+
+    h2{
+        font-size: 16px;
+    }
+
+    #heading{
+        margin-top: 60px;
+    }
+
+    #heading h1{
+        font-size: 12vw;
+        margin-left: 10px;
+    }
+
+    #heading #secondh1{
+        margin-left: 40px;
+    }
+
+    #chotiheading{
+        margin-top: 50px;
+        padding: 15px;
+    }
+
+    #chotiheading h5{
+        font-size: 3vw;
+        text-align: left;
+    }
+
+    #herofooter{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #second{
+        padding-top: 100px;
+    }
+
+    .elem h1{
+        font-size: 10vw;
+    }
+
+    #about{
+        flex-direction: column;
+        text-align: center;
+        padding: 10vw 5vw;
+    }
+
+    #about img{
+        width: 60%;
+    }
+
+    #textabout{
+        width: 100%;
+    }
+
+}
+#subscribe{
+    color: #fff;
+    padding: 20px 30px;
+    background-color: black;
+    
+
+}
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .6;
+
+    
+}
+#subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 10px;
+
+
+}
+#footer{
+    color: #fff;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+    padding: 40px 30px;
+
+}
+#footerleft{
+    display: flex;
+    gap: 20px;
+
+
+
+}
+#footerright{
+    display: flex;
+    gap: 20px;
+
+
+
+}
+
+#footer a{
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+}
+
+html, body{
+  height: 100%;
+}
+
+#main{
+  overflow: hidden;
+}
+
